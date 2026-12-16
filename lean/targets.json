@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-231733-EC41-SubquadraticNumberOfUnitCirclesThroughAtLeastThreePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f37d2bf9ffad9f0b9c7ed69b04e3b788a5f9c97400bedff40a58f53c932b0977",
+      "source": {
+        "revision": "910cc2e9544e2de1fb2558239ea66d79ba4552ae",
+        "path": "README.md",
+        "sha256": "b75a46b8280e42dd799ab87a8e0a437f0877f02677bd56b052f798b71f9f8945",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some problems on elementary geometry, printed page 2, first limit in equation (2). Some applications of graph theory and combinatorial methods to number theory and geometry, printed page 144, first limit in equation (7), with the count defined on page 143. On some of my conjectures in number theory and combinatorics, section III, printed page 18, second limit in the displayed conjecture.",
+        "prior_credit": "Paul Erdős posed the conjecture and gave a quadratic upper bound. In his 1983 paper, Erdős reports György Elekes’s construction with at least a positive constant times the number of points raised to the power of three halves qualifying unit circles.\nPaul Erdős 提出该猜想并给出了二次上界。Erdős 在 1983 年记载了 György Elekes 的点集构造。构造中符合条件的单位圆数，至少为点数的二分之三次幂乘以一个正常数。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the number of distinct unit circles through at least three points of $P$ uniformly $o(n^2)$? Explicitly, for every real $\\varepsilon>0$, does there exist a natural number $N$ such that every such $P$ with $n\\ge N$ satisfies $|C(P)|\\le \\varepsilon n^2$?",
+          "title": "Erdős Problem 104 on subquadratic growth of the number of unit circles through at least three points",
+          "value": "The proposition makes the subquadratic bound uniform over all configurations of the same size and counts each unit circle once by its center."
+        },
+        "zh": {
+          "statement": "经过 $P$ 中至少三个点的不同单位圆的个数，是否一致地为 $o(n^2)$？也就是说，对每个实数 $\\varepsilon>0$，是否存在自然数 $N$，使得每个满足 $n\\ge N$ 的这类点集 $P$ 都有 $|C(P)|\\le \\varepsilon n^2$？",
+          "title": "Erdős 问题 104：过至少三个点的单位圆个数的次二次增长",
+          "value": "该命题把次二次上界写成对所有相同点数的点集统一成立的估计，并按圆心为每个单位圆计数一次。"
+        }
+      }
+    }
+  }
 }
